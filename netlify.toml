@@ -1,2 +1,9 @@
 [build]
   publish = "movecheck-site"
+
+# Ancienne adresse Netlify -> domaine principal (évite le contenu en double pour Google)
+[[redirects]]
+  from = "https://nicolasrogerosteo.netlify.app/*"
+  to = "https://nicolasrogerosteopathe.com/:splat"
+  status = 301
+  force = true
